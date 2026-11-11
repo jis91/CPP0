@@ -3,7 +3,7 @@
 ## Goal
 
 I am a 42 student doing the C++ modules (C++98). I finished CPP Module 00
-(ex00 Megaphone and ex01 PhoneBook done and tested; ex02 Account optional).
+(ex00 Megaphone and ex01 PhoneBook done and tested).
 I am now starting Module 01:
 
 - ex00 BraiiiiiiinnnzzzZ (Zombie, newZombie, randomChump): stack vs heap
