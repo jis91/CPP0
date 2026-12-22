@@ -1,6 +1,6 @@
 NAME		= fixed
 CXX			= c++
-CXXFLAGS		= -Wall -Werror -Wextra -std=c++98 -MMD -MP 
+CXXFLAGS	= -Wall -Werror -Wextra -std=c++98 -MMD -MP 
 
 SRCS		= main.cpp Fixed.cpp
 OBJS_DIR	= obj_files/
