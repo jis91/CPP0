@@ -7,7 +7,7 @@
 
 int main(void)
 {
-	std::cout << "Hello and welcome to Animal program !" << std::endl << std::endl;
+	std::cout << "Hello and welcome to the Animal program !" << std::endl << std::endl;
 
 	std::cout << "First let's instantiate a few Animals : " << std::endl;
 	const Animal* animal = new Animal();
