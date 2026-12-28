@@ -26,3 +26,18 @@ Brain& Brain::operator=(const Brain& other)
 	}
 	return *this;
 }
+
+Brain::~Brain()
+{
+	std::cout << "Brain Destructor called" << std::endl;
+}
+
+const std::string& Brain::getIdea(int index) const
+{
+	return _ideas[index];
+}
+
+void Brain::setIdea(const std::string& idea, int index)
+{
+	_ideas[index] = idea;
+}
