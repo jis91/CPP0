@@ -1,6 +1,6 @@
 NAME		= animal
 CXX			= c++
-CXXFLAGS	= -Wall -Werror -Wextra -std=c++98 -MMD -MP -Wshadow
+CXXFLAGS	= -Wall -Werror -Wextra -std=c++98 -MMD -MP
 
 SRCS		= main.cpp Animal.cpp Dog.cpp Cat.cpp WrongCat.cpp WrongAnimal.cpp
 OBJS_DIR	= obj_files/

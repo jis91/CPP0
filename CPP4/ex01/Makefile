@@ -1,9 +1,9 @@
 NAME		= animalWithBrain
 
 CXX			= c++
-CXXFLAGS	= -Wall -Werror -Wextra -std=c++98 -MMD -MP -Wshadow
+CXXFLAGS	= -Wall -Werror -Wextra -std=c++98 -MMD -MP
 
-SRCS		= main.cpp Animal.cpp Dog.cpp Cat.cpp WrongCat.cpp WrongAnimal.cpp
+SRCS		= main.cpp Animal.cpp Dog.cpp Cat.cpp WrongCat.cpp WrongAnimal.cpp Brain.cpp
 OBJS_DIR	= obj_files/
 OBJS 		= $(addprefix $(OBJS_DIR), $(SRCS:.cpp=.o))
 

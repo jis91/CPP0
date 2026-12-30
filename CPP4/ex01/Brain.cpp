@@ -8,8 +8,7 @@ Brain::Brain()
 
 Brain::Brain(const Brain& other)
 {
-	if (this != &other)
-		*this = other;
+	*this = other;
 	std::cout << "Brain Copy Constructor called" << std::endl;
 }
 
@@ -18,12 +17,13 @@ Brain& Brain::operator=(const Brain& other)
 	int i = 0;
 	if (this != &other)
 	{
-		while (i < 100)
+		while (i < NUMBER_IDEAS)
 		{
 			this->_ideas[i] = other._ideas[i];
 			i++;
 		}
 	}
+	std::cout << "Brain Copy Assignment Operator called" << std::endl;
 	return *this;
 }
 
@@ -34,10 +34,21 @@ Brain::~Brain()
 
 const std::string& Brain::getIdea(int index) const
 {
+	static const std::string empty;
+	if (index < 0 || index >= NUMBER_IDEAS)
+	{
+		std::cout << "invalid index, out of range" << std::endl;
+		return empty;
+	}
 	return _ideas[index];
 }
 
 void Brain::setIdea(const std::string& idea, int index)
 {
+	if (index < 0 || index >= NUMBER_IDEAS)
+	{
+		std::cout << "invalid index, out of range" << std::endl;
+		return ;
+	}
 	_ideas[index] = idea;
 }
